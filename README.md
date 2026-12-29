@@ -30,6 +30,7 @@ Em poucos minutos a página fica no ar em
 | O quê | Onde |
 |---|---|
 | WhatsApp | trocar `5543999519210` (todas as ocorrências) |
+| Mensagem do botão de compartilhar | texto após `https://wa.me/?text=` (2 ocorrências, codificado para URL) |
 | E-mail | trocar `anaufpr@hotmail.com` |
 | Valor / nº de atendidos | seção `.stats` e seção `#projeto` |
 | Cores | bloco `:root` no `<style>` (`--gold`, `--ink`, `--cream`) |
